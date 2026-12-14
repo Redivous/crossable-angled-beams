@@ -36,7 +36,7 @@
     </Reference>
   </ItemGroup>
 
-  <Target Name="Deploy" AfterTargets="Build">
+  <Target Name="Deploy" AfterTargets="Build" Condition="'$(CI)' != 'true'">
     <Exec Command="cp $(TargetPath) '/home/redivous/.local/share/com.kesomannen.gale/valheim/profiles/Mod Developement/BepInEx/plugins/'" />
   </Target>
 
