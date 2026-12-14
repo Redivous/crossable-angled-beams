@@ -1,0 +1,53 @@
+name: Publish to Hexium
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Build
+        run: dotnet build crossable-angled-beams/crossable-angled-beams.csproj -c Release
+
+      - name: Package
+        run: |
+          mkdir dist
+          cp manifest.json README.md icon.png dist/
+          cp output/crossable-angled-beams/crossable-angled-beams.dll dist/
+          cd dist
+          zip CrossableAngledBeams-${GITHUB_REF_NAME#v}.zip manifest.json README.md icon.png crossable-angled-beams.dll
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: dist/*.zip
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: package
+          path: dist
+
+      - name: Publish to Hexium
+        uses: elridion/publish-hexium@v1
+        with:
+          token: ${{ secrets.HEXIUM_TOKEN }}
+          package: dist/*.zip
+          metadata: hexium.json
+          author: Redivous
