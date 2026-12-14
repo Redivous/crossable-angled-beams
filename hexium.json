@@ -1,4 +1,5 @@
 {
-    "catagories": ["Quality of Life", "Building", "Deep North Update", "Valheim 1.0"],
+    "name": "CrossableAngledBeams",
+    "categories": ["Quality of Life", "Building", "Deep North Update", "Valheim 1.0"],
     "install_location": "client"
 }
