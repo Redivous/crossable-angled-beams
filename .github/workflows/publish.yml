@@ -23,7 +23,7 @@ jobs:
         run: |
           mkdir dist
           cp manifest.json README.md icon.png dist/
-          cp output/crossable-angled-beams/crossable-angled-beams.dll dist/
+          cp crossable-angled-beams/bin/Release/crossable-angled-beams.dll dist/
           cd dist
           zip CrossableAngledBeams-${GITHUB_REF_NAME#v}.zip manifest.json README.md icon.png crossable-angled-beams.dll
 
