@@ -1,7 +1,7 @@
 {
   "name": "CrossableAngledBeams",
   "version_number": "1.0.0",
-  "description": "Lets angled beams snap where they cross.",
+  "description": "Allows angled beams to cross snap.",
   "author_name": "Redivous",
   "dependencies": [],
   "website_url": "https://github.com/redivous/crossable-angled-beams"

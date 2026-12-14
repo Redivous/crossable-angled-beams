@@ -1,6 +1,6 @@
 # Crossable Angled Beams
 
-Lets angled beams snap where they cross another beam of the same type.
+Allows angled beams to diagonally snap across another beam of the same type.
 
 
 ## With Mod Enabled:
