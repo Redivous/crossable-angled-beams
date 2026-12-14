@@ -5,7 +5,6 @@
     <RootNamespace>crossable_angled_beams</RootNamespace>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <NoWarn>$(NoWarn);MSB3245;MSB3243</NoWarn>
-    <OutputPath>../../output/crossable-angled-beams/</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
 
