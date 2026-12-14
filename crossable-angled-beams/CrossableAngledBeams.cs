@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace crossable_angled_beams
 {
-    [BepInPlugin("redivous.crossable-angled-beams", "Crossable Angled Beams", "1.0.0")]
+    [BepInPlugin("redivous.crossable-angled-beams", "Crossable Angled Beams", "1.0.1")]
     public class CrossableAngledBeamsPlugin : BaseUnityPlugin
     {
         const float SamePlace = 0.05f;

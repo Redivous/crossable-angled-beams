@@ -1,6 +1,6 @@
 {
   "name": "CrossableAngledBeams",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "description": "Allows angled beams to cross snap.",
   "author_name": "Redivous",
   "dependencies": [],
