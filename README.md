@@ -1,6 +1,10 @@
 # Crossable Angled Beams
 
-Let's angled beams snap where they cross another beam of the same type.
+Lets angled beams snap where they cross another beam of the same type.
+
+![With Mod Enabled](https://raw.githubusercontent.com/Redivous/crossable-angled-beams/main/images/mod-enabled.png)
+
+![vanilla](https://raw.githubusercontent.com/Redivous/crossable-angled-beams/main/images/vanilla.png)
 
 ## Installation
 Install via Gale, or manually drop the DLL into your BepInEx/plugins folder.
